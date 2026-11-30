@@ -9,213 +9,6 @@ Neural information retrieval refers to the applications of neural networks, spec
 This research theme focuses on designing novel neural methods for IR and developing benchmarks for their evaluation.
 
 <br/>
-<h1>Keynotes, invited talks, and lectures</h1>
-<hr />
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Learning to Rank (Lecture)</h2>
-    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
-    Virtual, February 2026<br/>
-    <a href="https://www.slideshare.net/slideshow/neural-learning-to-rank-lecture-slides/286239000">SlideShare</a> |
-    <a href="../files/ltr-ucl-2026.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>What’s next for deep learning for Search? (Invited Talk)</h2>
-    <a href="https://www.etsy.com/" style="text-decoration:none;color:inherit">Etsy</a><br/>
-    Virtual, November 2022<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/whats-next-for-deep-learning-for-search">SlideShare</a> |
-    <a href="../files/neuralir-etsy-20221103-221103184008-9846c924.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Efficient Machine Learning and Machine Learning for Efficiency in Information Retrieval (Keynote)</h2>
-    <a href="https://reneuir.org/2022/" style="text-decoration:none;color:inherit">The Workshop on Reaching Efficiency in Neural Information Retrieval (ReNeuIR)</a>,
-    <a href="https://sigir.org/sigir2022/" style="text-decoration:none;color:inherit">SIGIR</a><br/>
-    Virtual, July 2022<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/efficient-machine-learning-and-machine-learning-for-efficiency-in-information-retrieval-keynote-sigir-2022-reneuir-workshop">SlideShare</a> |
-    <a href="../files/efficiency-keynote-reneuir2022-220715112827-4ae435fc.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Learning to Rank (Lecture)</h2>
-    <a href="https://www.dsce.edu.in/" style="text-decoration:none;color:inherit">Dayananda Sagar College of Engineering</a><br/>
-    Virtual, May 2022<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank-251855268">SlideShare</a> |
-    <a href="../files/ltr-dsce2022-220525170410-c23eee87.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Deep Learning for Effective, Exposure-Aware, and Efficient Information Retrieval (Invited Talk)</h2>
-    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/" style="text-decoration:none;color:inherit">Microsoft Research Cambridge</a><br/>
-    Virtual, April 2022<br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Information Retrieval: In search of meaningful progress (Invited Talk)</h2>
-    <a href="http://ciir.cs.umass.edu/talks" style="text-decoration:none;color:inherit">CIIR Talk Series</a>,
-    <a href="http://umass.edu/" style="text-decoration:none;color:inherit">University of Massachusetts Amherst</a><br/>
-    Virtual, March 2021<br/>
-    <a href="http://ciir.cs.umass.edu/node/571">Details</a> |
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-information-retrieval-in-search-of-meaningful-progress">SlideShare</a> |
-    <a href="../files/neuralir-progress-210312005516.pptx">PPT</a> |
-    <a href="https://www.youtube.com/watch?v=XCKNfPHnqks">Recording</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Information Retrieval: In search of meaningful progress (Invited Talk)</h2>
-    <a href="https://wiki.umiacs.umd.edu/clip/index.php/Events" style="text-decoration:none;color:inherit">CLIP Colloquium</a>,
-    <a href="https://umd.edu/" style="text-decoration:none;color:inherit">University of Maryland</a><br/>
-    Virtual, March 2021<br/>
-    <a href="https://languagescience.umd.edu/events/clip-colloquium-bhashkar-mitra-microsoft">Details</a> |
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-information-retrieval-in-search-of-meaningful-progress">SlideShare</a> |
-    <a href="../files/neuralir-progress-210312005516.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Deep Neural Methods for Retrieval (Lecture)</h2>
-    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
-    Virtual, March 2021<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/deep-neural-methods-for-retrieval">SlideShare</a> |
-    <a href="../files/deep-ltr-200418150118.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Learning to Rank (Lecture)</h2>
-    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
-    Virtual, March 2021<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank-231759858">SlideShare</a> |
-    <a href="../files/ltr-200410152536.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Benchmarking for Neural Information Retrieval: MS MARCO, TREC, and Beyond (Keynote)</h2>
-    <a href="https://www.nliwod.org/past-workshops/2020/home.html" style="text-decoration:none;color:inherit">NLIWOD workshop</a>,
-    <a href="https://iswc2020.semanticweb.org/" style="text-decoration:none;color:inherit">International Semantic Web Conference</a><br/>
-    Virtual, November 2020<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/benchmarking-for-neural-information-retrieval-ms-marco-trec-and-beyond">SlideShare</a> |
-    <a href="../files/keynote-nliwod2020-benchmarking-201102133141.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Deep Neural Methods for Retrieval (Lecture)</h2>
-    <a href="https://www.cs.emory.edu/home/" style="text-decoration:none;color:inherit">Emory University</a><br/>
-    Virtual, April 2020<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/deep-neural-methods-for-retrieval">SlideShare</a> |
-    <a href="../files/deep-ltr-200418150118.pptx">PPT</a> |
-    <a href="https://www.youtube.com/watch?v=y-6OJzLZgEE">Recording</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Learning to Rank (Lecture)</h2>
-    <a href="https://www.cs.emory.edu/home/" style="text-decoration:none;color:inherit">Emory University</a><br/>
-    Virtual, April 2020<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank-231759858">SlideShare</a> |
-    <a href="../files/ltr-200410152536.pptx">PPT</a> |
-    <a href="https://www.youtube.com/watch?v=1uut7IGStw8">Recording</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Learning to Rank for Information Retrieval with Neural Networks (Lecture)</h2>
-    <a href="http://sigir.org/afirm2020/" style="text-decoration:none;color:inherit"> ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)</a><br/>
-    Cape Town, South Africa, January 2020<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/learning-to-rank-with-neural-networks-226255754">SlideShare</a> |
-    <a href="../files/ltr-afirm2020-200130222143.pptx">PPT</a> |
-    <a href="https://www.youtube.com/watch?v=kiPpt5Ax1EY">Recording</a> |
-    <a href="https://github.com/spacemanidol/AFIRMDeepLearning2020">Hands-on lab materials</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Deep Learning for Search (Lecture)</h2>
-    <a href="http://sigir.org/afirm2019/" style="text-decoration:none;color:inherit"> ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)</a><br/>
-    Cape Town, South Africa, January 2019<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/deep-learning-for-search-128258666">SlideShare</a> |
-    <a href="../files/12-190117071459.pptx">PPT</a> |
-    <a href="https://github.com/spacemanidol/AFIRM2019DeepLearning">Hands-on lab materials</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>5 Lessons Learned from Designing Neural Models for Information Retrieval (Keynote)</h2>
-    <a href="https://sites.google.com/site/frenchsemanticir/home/rise-2018" style="text-decoration:none;color:inherit">The 10th Recherche d’Information SEmantique (RISE) workshop</a>,
-    <a href="https://project.inria.fr/coriataln2018/fr/" style="text-decoration:none;color:inherit">The CORIA-TALN-RJC conference</a><br/>
-    Rennes, France, May 2018<br/>
-    <a href="https://www.slideshare.net/slideshow/5-lessons-learned-from-designing-neural-models-for-information-retrieval/97067028">SlideShare</a> |
-    <a href="../files/neuralir-lessonslearned-keynote-180514174717.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>A Simple Introduction to Neural Information Retrieval (Lecture)</h2>
-    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
-    London, UK, March 2018<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/a-simple-introduction-to-neural-information-retrieval">SlideShare</a> |
-    <a href="../files/neuralir-lecturenotes-mar2018-180321205614.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
-    <a href="https://www.meta.com/media-gallery/offices-around-the-world/meta-seattle/" style="text-decoration:none;color:inherit">Facebook</a><br/>
-    Seattle, USA, November 2017<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-82989469">SlideShare</a> |
-    <a href="../files/neuralir-nov2017-171129165345.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
-    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-redmond/" style="text-decoration:none;color:inherit">Microsoft Research Redmond</a><br/>
-    Redmond, USA, November 2017<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-82989469">SlideShare</a> |
-    <a href="../files/neuralir-nov2017-171129165345.pptx">PPT</a> |
-    <a href="https://www.youtube.com/watch?v=g1Pgo5yTIKg">Recording</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
-    <a href="https://www.gla.ac.uk/schools/computing/" style="text-decoration:none;color:inherit">School of Computing Sciences</a>,
-    <a href="https://www.gla.ac.uk/" style="text-decoration:none;color:inherit">University of Glasgow</a><br/>
-    Glasgow, UK, November 2017<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-82989469">SlideShare</a> |
-    <a href="../files/neuralir-nov2017-171129165345.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Models for Document Ranking (Invited Talk)</h2>
-    <a href="http://alexandria-project.eu/4th-int-alexandria-workshop-19-20-october-2017/" style="text-decoration:none;color:inherit">The 4th International Alexandria Workshop</a><br/>
-    Hannover, Germany, October 2017<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-document-ranking">SlideShare</a> |
-    <a href="../files/neuralir-alexandriaworkshop-171018093149.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
-    <a href="http://talks.cam.ac.uk/talk/index/87641" style="text-decoration:none;color:inherit">The NLIP seminar series</a>,
-    <a href="https://www.csap.cam.ac.uk/organisations/department-computer-science-and-technology/" style="text-decoration:none;color:inherit">University of Cambridge computer laboratory</a><br/>
-    Cambridge, UK, October 2017<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-80731267">SlideShare</a> |
-    <a href="../files/neuralir-camnlipsem-171012093328.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Using Text Embeddings for Information Retrieval (Invited Talk)</h2>
-    <a href="http://www.gla.ac.uk/schools/computing/" style="text-decoration:none;color:inherit">School of Computing Sciences</a>,
-    <a href="http://www.gla.ac.uk/" style="text-decoration:none;color:inherit">University of Glasgow</a><br/>
-    Glasgow, UK, May 2016<br/>
-    <a href="http://www.slideshare.net/BhaskarMitra3/using-text-embeddings-for-information-retrieval">SlideShare</a> |
-    <a href="../files/textembeddingsforir-glasgow-160523190221.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Vectorland: Brief Notes from Using Text Embeddings for Search (Invited Talk)</h2>
-    <a href="http://irsg.bcs.org/SearchSolutions/2015/sse2015.php" style="text-decoration:none;color:inherit">Search Solutions</a><br/>
-    London, UK, November 2015<br/>
-    <a href="http://www.slideshare.net/BhaskarMitra3/vectorland-brief-notes-from-using-text-embeddings-for-search">SlideShare</a> |
-    <a href="../files/vectorland-151126121952-lva1-app6892.pptx">PPT</a><br/>
-  </article>
-</div>
-
-<br/><br/>
-<h1>Shared task organization</h1>
-<hr />
-* [Deep Learning track](https://microsoft.github.io/msmarco/TREC-Deep-Learning), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2019-2023)
-* [Microsoft MAchine Reading COmprehension (MS MARCO)](http://www.msmarco.org/) passage and document ranking leaderboards, November 2018.
-
-<br/><br/>
-<h1>Workshop organization</h1>
-<hr />
-* [ReNeuIR at SIGIR 2024: The Third Workshop on Reaching Efficiency in Neural Information Retrieval](https://reneuir.org/), [SIGIR](https://sigir.org/sigir2024/), July 2024
-* [Neu-IR’17: SIGIR 2017 Workshop on Neural Information Retrieval](http://neu-ir.weebly.com/) ([report](https://bhaskar-mitra.github.io/showpdf/?file=3190580.3190603)), [SIGIR](https://sigir.org/sigir2017/), August 2017
-* [Neu-IR 2016: The SIGIR 2016 Workshop on Neural Information Retrieval](https://www.microsoft.com/en-us/research/event/neuir2016/) ([report](https://bhaskar-mitra.github.io/showpdf/?file=3053408.3053425)), [SIGIR](https://sigir.org/sigir2016/), July 2016
-
-<br/><br/>
-<h1>Tutorial organization</h1>
-<hr />
-* Learning to Rank for Information Retrieval with Neural Networks ([slides](https://www.slideshare.net/BhaskarMitra3/learning-to-rank-with-neural-networks-226255754) + [video](https://www.youtube.com/watch?v=kiPpt5Ax1EY) + [hands-on lab materials](https://github.com/spacemanidol/AFIRMDeepLearning2020)),[ ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)](http://sigir.org/afirm2020/), January 2020
-* [Deep Learning for Search](http://fire.irsi.res.in/fire/2019/Tutorials) ([slides](https://www.slideshare.net/BhaskarMitra3/deep-learning-for-search-204326329)), [Forum for Information Retrieval Evaluation (FIRE)](http://fire.irsi.res.in/fire/2019/home), December 2019
-* Neural Learning to Rank ([slides](https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank)), [IVADO recommender systems summer school](https://ivado.ca/en/trainings/workshops/workshop-recommender-systems/), August 2019
-* Deep Learning for Search ([slides](https://www.slideshare.net/BhaskarMitra3/deep-learning-for-search-128258666) + [hands-on lab materials](https://github.com/spacemanidol/AFIRM2019DeepLearning)), [ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)](http://sigir.org/afirm2019/), January 2019
-* Neural Networks for Information Retrieval, [ECIR](http://www.ecir2018.org/), March 2018
-* Neural Networks for Information Retrieval, [WSDM](http://www.wsdm-conference.org/2018/), February 2018
-* NN4IR: The SIGIR 2017 tutorial on Neural Networks for Information Retrieval, [SIGIR](https://sigir.org/sigir2017/), August 2017
-* [The WSDM 2017 Tutorial on Neural Text Embeddings for Information Retrieval](https://www.microsoft.com/en-us/research/event/wsdm-2017-tutorial-neural-text-embeddings-information-retrieval/) ([slides](http://www.slideshare.net/BhaskarMitra3/neural-text-embeddings-for-information-retrieval-wsdm-2017)), [WSDM](http://www.wsdm-conference.org/2017/), February 2017
-
-<br /><br />
 <h1>Publications</h1>
 <hr />
 <div class="list__item">
@@ -642,3 +435,210 @@ This research theme focuses on designing novel neural methods for IR and develop
     <a href="../showpdf/?file=CNTKBook-20160217">PDF</a>
   </article>
 </div>
+
+<br/><br/>
+<h1>Keynotes, invited talks, and lectures</h1>
+<hr />
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Learning to Rank (Lecture)</h2>
+    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
+    Virtual, February 2026<br/>
+    <a href="https://www.slideshare.net/slideshow/neural-learning-to-rank-lecture-slides/286239000">SlideShare</a> |
+    <a href="../files/ltr-ucl-2026.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>What’s next for deep learning for Search? (Invited Talk)</h2>
+    <a href="https://www.etsy.com/" style="text-decoration:none;color:inherit">Etsy</a><br/>
+    Virtual, November 2022<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/whats-next-for-deep-learning-for-search">SlideShare</a> |
+    <a href="../files/neuralir-etsy-20221103-221103184008-9846c924.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Efficient Machine Learning and Machine Learning for Efficiency in Information Retrieval (Keynote)</h2>
+    <a href="https://reneuir.org/2022/" style="text-decoration:none;color:inherit">The Workshop on Reaching Efficiency in Neural Information Retrieval (ReNeuIR)</a>,
+    <a href="https://sigir.org/sigir2022/" style="text-decoration:none;color:inherit">SIGIR</a><br/>
+    Virtual, July 2022<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/efficient-machine-learning-and-machine-learning-for-efficiency-in-information-retrieval-keynote-sigir-2022-reneuir-workshop">SlideShare</a> |
+    <a href="../files/efficiency-keynote-reneuir2022-220715112827-4ae435fc.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Learning to Rank (Lecture)</h2>
+    <a href="https://www.dsce.edu.in/" style="text-decoration:none;color:inherit">Dayananda Sagar College of Engineering</a><br/>
+    Virtual, May 2022<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank-251855268">SlideShare</a> |
+    <a href="../files/ltr-dsce2022-220525170410-c23eee87.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Deep Learning for Effective, Exposure-Aware, and Efficient Information Retrieval (Invited Talk)</h2>
+    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/" style="text-decoration:none;color:inherit">Microsoft Research Cambridge</a><br/>
+    Virtual, April 2022<br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Information Retrieval: In search of meaningful progress (Invited Talk)</h2>
+    <a href="http://ciir.cs.umass.edu/talks" style="text-decoration:none;color:inherit">CIIR Talk Series</a>,
+    <a href="http://umass.edu/" style="text-decoration:none;color:inherit">University of Massachusetts Amherst</a><br/>
+    Virtual, March 2021<br/>
+    <a href="http://ciir.cs.umass.edu/node/571">Details</a> |
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-information-retrieval-in-search-of-meaningful-progress">SlideShare</a> |
+    <a href="../files/neuralir-progress-210312005516.pptx">PPT</a> |
+    <a href="https://www.youtube.com/watch?v=XCKNfPHnqks">Recording</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Information Retrieval: In search of meaningful progress (Invited Talk)</h2>
+    <a href="https://wiki.umiacs.umd.edu/clip/index.php/Events" style="text-decoration:none;color:inherit">CLIP Colloquium</a>,
+    <a href="https://umd.edu/" style="text-decoration:none;color:inherit">University of Maryland</a><br/>
+    Virtual, March 2021<br/>
+    <a href="https://languagescience.umd.edu/events/clip-colloquium-bhashkar-mitra-microsoft">Details</a> |
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-information-retrieval-in-search-of-meaningful-progress">SlideShare</a> |
+    <a href="../files/neuralir-progress-210312005516.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Deep Neural Methods for Retrieval (Lecture)</h2>
+    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
+    Virtual, March 2021<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/deep-neural-methods-for-retrieval">SlideShare</a> |
+    <a href="../files/deep-ltr-200418150118.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Learning to Rank (Lecture)</h2>
+    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
+    Virtual, March 2021<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank-231759858">SlideShare</a> |
+    <a href="../files/ltr-200410152536.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Benchmarking for Neural Information Retrieval: MS MARCO, TREC, and Beyond (Keynote)</h2>
+    <a href="https://www.nliwod.org/past-workshops/2020/home.html" style="text-decoration:none;color:inherit">NLIWOD workshop</a>,
+    <a href="https://iswc2020.semanticweb.org/" style="text-decoration:none;color:inherit">International Semantic Web Conference</a><br/>
+    Virtual, November 2020<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/benchmarking-for-neural-information-retrieval-ms-marco-trec-and-beyond">SlideShare</a> |
+    <a href="../files/keynote-nliwod2020-benchmarking-201102133141.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Deep Neural Methods for Retrieval (Lecture)</h2>
+    <a href="https://www.cs.emory.edu/home/" style="text-decoration:none;color:inherit">Emory University</a><br/>
+    Virtual, April 2020<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/deep-neural-methods-for-retrieval">SlideShare</a> |
+    <a href="../files/deep-ltr-200418150118.pptx">PPT</a> |
+    <a href="https://www.youtube.com/watch?v=y-6OJzLZgEE">Recording</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Learning to Rank (Lecture)</h2>
+    <a href="https://www.cs.emory.edu/home/" style="text-decoration:none;color:inherit">Emory University</a><br/>
+    Virtual, April 2020<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank-231759858">SlideShare</a> |
+    <a href="../files/ltr-200410152536.pptx">PPT</a> |
+    <a href="https://www.youtube.com/watch?v=1uut7IGStw8">Recording</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Learning to Rank for Information Retrieval with Neural Networks (Lecture)</h2>
+    <a href="http://sigir.org/afirm2020/" style="text-decoration:none;color:inherit"> ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)</a><br/>
+    Cape Town, South Africa, January 2020<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/learning-to-rank-with-neural-networks-226255754">SlideShare</a> |
+    <a href="../files/ltr-afirm2020-200130222143.pptx">PPT</a> |
+    <a href="https://www.youtube.com/watch?v=kiPpt5Ax1EY">Recording</a> |
+    <a href="https://github.com/spacemanidol/AFIRMDeepLearning2020">Hands-on lab materials</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Deep Learning for Search (Lecture)</h2>
+    <a href="http://sigir.org/afirm2019/" style="text-decoration:none;color:inherit"> ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)</a><br/>
+    Cape Town, South Africa, January 2019<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/deep-learning-for-search-128258666">SlideShare</a> |
+    <a href="../files/12-190117071459.pptx">PPT</a> |
+    <a href="https://github.com/spacemanidol/AFIRM2019DeepLearning">Hands-on lab materials</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>5 Lessons Learned from Designing Neural Models for Information Retrieval (Keynote)</h2>
+    <a href="https://sites.google.com/site/frenchsemanticir/home/rise-2018" style="text-decoration:none;color:inherit">The 10th Recherche d’Information SEmantique (RISE) workshop</a>,
+    <a href="https://project.inria.fr/coriataln2018/fr/" style="text-decoration:none;color:inherit">The CORIA-TALN-RJC conference</a><br/>
+    Rennes, France, May 2018<br/>
+    <a href="https://www.slideshare.net/slideshow/5-lessons-learned-from-designing-neural-models-for-information-retrieval/97067028">SlideShare</a> |
+    <a href="../files/neuralir-lessonslearned-keynote-180514174717.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>A Simple Introduction to Neural Information Retrieval (Lecture)</h2>
+    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
+    London, UK, March 2018<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/a-simple-introduction-to-neural-information-retrieval">SlideShare</a> |
+    <a href="../files/neuralir-lecturenotes-mar2018-180321205614.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
+    <a href="https://www.meta.com/media-gallery/offices-around-the-world/meta-seattle/" style="text-decoration:none;color:inherit">Facebook</a><br/>
+    Seattle, USA, November 2017<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-82989469">SlideShare</a> |
+    <a href="../files/neuralir-nov2017-171129165345.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
+    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-redmond/" style="text-decoration:none;color:inherit">Microsoft Research Redmond</a><br/>
+    Redmond, USA, November 2017<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-82989469">SlideShare</a> |
+    <a href="../files/neuralir-nov2017-171129165345.pptx">PPT</a> |
+    <a href="https://www.youtube.com/watch?v=g1Pgo5yTIKg">Recording</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
+    <a href="https://www.gla.ac.uk/schools/computing/" style="text-decoration:none;color:inherit">School of Computing Sciences</a>,
+    <a href="https://www.gla.ac.uk/" style="text-decoration:none;color:inherit">University of Glasgow</a><br/>
+    Glasgow, UK, November 2017<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-82989469">SlideShare</a> |
+    <a href="../files/neuralir-nov2017-171129165345.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Models for Document Ranking (Invited Talk)</h2>
+    <a href="http://alexandria-project.eu/4th-int-alexandria-workshop-19-20-october-2017/" style="text-decoration:none;color:inherit">The 4th International Alexandria Workshop</a><br/>
+    Hannover, Germany, October 2017<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-document-ranking">SlideShare</a> |
+    <a href="../files/neuralir-alexandriaworkshop-171018093149.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Neural Models for Information Retrieval (Invited Talk)</h2>
+    <a href="http://talks.cam.ac.uk/talk/index/87641" style="text-decoration:none;color:inherit">The NLIP seminar series</a>,
+    <a href="https://www.csap.cam.ac.uk/organisations/department-computer-science-and-technology/" style="text-decoration:none;color:inherit">University of Cambridge computer laboratory</a><br/>
+    Cambridge, UK, October 2017<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/neural-models-for-information-retrieval-80731267">SlideShare</a> |
+    <a href="../files/neuralir-camnlipsem-171012093328.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Using Text Embeddings for Information Retrieval (Invited Talk)</h2>
+    <a href="http://www.gla.ac.uk/schools/computing/" style="text-decoration:none;color:inherit">School of Computing Sciences</a>,
+    <a href="http://www.gla.ac.uk/" style="text-decoration:none;color:inherit">University of Glasgow</a><br/>
+    Glasgow, UK, May 2016<br/>
+    <a href="http://www.slideshare.net/BhaskarMitra3/using-text-embeddings-for-information-retrieval">SlideShare</a> |
+    <a href="../files/textembeddingsforir-glasgow-160523190221.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Vectorland: Brief Notes from Using Text Embeddings for Search (Invited Talk)</h2>
+    <a href="http://irsg.bcs.org/SearchSolutions/2015/sse2015.php" style="text-decoration:none;color:inherit">Search Solutions</a><br/>
+    London, UK, November 2015<br/>
+    <a href="http://www.slideshare.net/BhaskarMitra3/vectorland-brief-notes-from-using-text-embeddings-for-search">SlideShare</a> |
+    <a href="../files/vectorland-151126121952-lva1-app6892.pptx">PPT</a><br/>
+  </article>
+</div>
+
+<br/><br/>
+<h1>Shared task organization</h1>
+<hr />
+* [Deep Learning track](https://microsoft.github.io/msmarco/TREC-Deep-Learning), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2019-2023)
+* [Microsoft MAchine Reading COmprehension (MS MARCO)](http://www.msmarco.org/) passage and document ranking leaderboards, November 2018.
+
+<br/><br/>
+<h1>Workshop organization</h1>
+<hr />
+* [ReNeuIR at SIGIR 2024: The Third Workshop on Reaching Efficiency in Neural Information Retrieval](https://reneuir.org/), [SIGIR](https://sigir.org/sigir2024/), July 2024
+* [Neu-IR’17: SIGIR 2017 Workshop on Neural Information Retrieval](http://neu-ir.weebly.com/) ([report](https://bhaskar-mitra.github.io/showpdf/?file=3190580.3190603)), [SIGIR](https://sigir.org/sigir2017/), August 2017
+* [Neu-IR 2016: The SIGIR 2016 Workshop on Neural Information Retrieval](https://www.microsoft.com/en-us/research/event/neuir2016/) ([report](https://bhaskar-mitra.github.io/showpdf/?file=3053408.3053425)), [SIGIR](https://sigir.org/sigir2016/), July 2016
+
+<br/><br/>
+<h1>Tutorial organization</h1>
+<hr />
+* Learning to Rank for Information Retrieval with Neural Networks ([slides](https://www.slideshare.net/BhaskarMitra3/learning-to-rank-with-neural-networks-226255754) + [video](https://www.youtube.com/watch?v=kiPpt5Ax1EY) + [hands-on lab materials](https://github.com/spacemanidol/AFIRMDeepLearning2020)),[ ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)](http://sigir.org/afirm2020/), January 2020
+* [Deep Learning for Search](http://fire.irsi.res.in/fire/2019/Tutorials) ([slides](https://www.slideshare.net/BhaskarMitra3/deep-learning-for-search-204326329)), [Forum for Information Retrieval Evaluation (FIRE)](http://fire.irsi.res.in/fire/2019/home), December 2019
+* Neural Learning to Rank ([slides](https://www.slideshare.net/BhaskarMitra3/neural-learning-to-rank)), [IVADO recommender systems summer school](https://ivado.ca/en/trainings/workshops/workshop-recommender-systems/), August 2019
+* Deep Learning for Search ([slides](https://www.slideshare.net/BhaskarMitra3/deep-learning-for-search-128258666) + [hands-on lab materials](https://github.com/spacemanidol/AFIRM2019DeepLearning)), [ACM SIGIR/SIGKDD Africa Summer School on Machine Learning for Data Mining and Search (AFIRM)](http://sigir.org/afirm2019/), January 2019
+* Neural Networks for Information Retrieval, [ECIR](http://www.ecir2018.org/), March 2018
+* Neural Networks for Information Retrieval, [WSDM](http://www.wsdm-conference.org/2018/), February 2018
+* NN4IR: The SIGIR 2017 tutorial on Neural Networks for Information Retrieval, [SIGIR](https://sigir.org/sigir2017/), August 2017
+* [The WSDM 2017 Tutorial on Neural Text Embeddings for Information Retrieval](https://www.microsoft.com/en-us/research/event/wsdm-2017-tutorial-neural-text-embeddings-information-retrieval/) ([slides](http://www.slideshare.net/BhaskarMitra3/neural-text-embeddings-for-information-retrieval-wsdm-2017)), [WSDM](http://www.wsdm-conference.org/2017/), February 2017
