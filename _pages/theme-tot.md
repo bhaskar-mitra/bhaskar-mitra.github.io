@@ -12,12 +12,6 @@ Complex phenomena include contextual memories, comparisons, mentions of uncertai
 Current IR systems are not well-equipped to address ToT information needs.
 
 <br/>
-<h1>Shared task organization</h1>
-<hr />
-* [Tip-of-the-Tongue task](https://ntcir-tot.github.io/), [NII Test Collection for IR Systems (NTCIR)](https://research.nii.ac.jp/ntcir/index-en.html), (2026)
-* [Tip-of-the-Tongue track](https://trec-tot.github.io/), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2023-2025)
-
-<br /><br />
 <h1>Publications</h1>
 <hr />
 <div class="list__item">
@@ -68,3 +62,9 @@ Current IR systems are not well-equipped to address ToT information needs.
     <a href="https://arxiv.org/abs/2101.07124">ArXiv</a>
   </article>
 </div>
+
+<br/><br/>
+<h1>Shared task organization</h1>
+<hr />
+* [Tip-of-the-Tongue task](https://ntcir-tot.github.io/), [NII Test Collection for IR Systems (NTCIR)](https://research.nii.ac.jp/ntcir/index-en.html), (2026)
+* [Tip-of-the-Tongue track](https://trec-tot.github.io/), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2023-2025)
