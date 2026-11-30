@@ -25,6 +25,12 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="../files/emancipatory-ir-ntcir2026-keynote.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Information Retrieval & Society</h2>
+    <a href="https://www.ru.nl/en" style="text-decoration:none;color:inherit">Radboud University</a><br/>
+    Virtual, December 2026<br/>
+    <a href="../files/IR-and-Society-Radboud.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     <h2>Emancipatory Information Retrieval: Towards Critical IR Theories and Practices</h2>
     <a href="https://sigir2026.org/" style="text-decoration:none;color:inherit">ACM SIGIR</a><br/>
     Naarm / Melbourne, Australia, July 2026<br/>
