@@ -8,42 +8,6 @@ author_profile: true
 This research theme focuses on the design and develoment of new metrics, benchmarks, and approaches for evaluating information retrieval, AI, and other computing systems.
 
 <br/>
-<h1>Keynotes, invited talks, and lectures</h1>
-<hr />
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>So, You Want to Release a Dataset? Reflections on Benchmark Development, Community Building, and Making Robust Scientific Progress (Invited Talk)</h2>
-    <a href="https://research.atspotify.com/" style="text-decoration:none;color:inherit">Spotify</a><br/>
-    Virtual, September 2022<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/so-you-want-to-release-a-dataset-reflections-on-benchmark-development-community-building-and-making-robust-scientific-progress">SlideShare</a> |
-    <a href="../showpdf/?file=releasing-datasets-spotify2022-220916140856-f7c6c8f8">PDF</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Benchmarking for Neural Information Retrieval: MS MARCO, TREC, and Beyond (Keynote)</h2>
-    <a href="https://www.nliwod.org/past-workshops/2020/home.html" style="text-decoration:none;color:inherit">NLIWOD workshop</a>,
-    <a href="https://iswc2020.semanticweb.org/" style="text-decoration:none;color:inherit">International Semantic Web Conference</a><br/>
-    Virtual, November 2020<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/benchmarking-for-neural-information-retrieval-ms-marco-trec-and-beyond">SlideShare</a> |
-    <a href="../files/keynote-nliwod2020-benchmarking-201102133141.pptx">PPT</a><br/>
-  </article>
-</div>
-
-<br/><br/>
-<h1>Shared task organization</h1>
-<hr />
-* [Tip-of-the-Tongue task](https://ntcir-tot.github.io/), [NII Test Collection for IR Systems (NTCIR)](https://research.nii.ac.jp/ntcir/index-en.html), (2026)
-* [Tip-of-the-Tongue track](https://trec-tot.github.io/), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2023-2025)
-* [Deep Learning track](https://microsoft.github.io/msmarco/TREC-Deep-Learning), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2019-2023)
-* [Microsoft MAchine Reading COmprehension (MS MARCO)](http://www.msmarco.org/) passage and document ranking leaderboards, November 2018.
-
-<br/><br/>
-<h1>Workshop organization</h1>
-<hr />
-* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2025/), [SIGIR](https://sigir2025.dei.unipd.it/), July 2025
-* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/WSDM2025/), [WSDM](https://www.wsdm-conference.org/2025/), March 2025
-* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2024/), [SIGIR](https://sigir.org/sigir2024/), July 2024
-
-<br /><br />
 <h1>Publications</h1>
 <hr />
 <div class="list__item">
@@ -362,3 +326,39 @@ This research theme focuses on the design and develoment of new metrics, benchma
     <a href="../showpdf/?file=2661829.2661922">PDF</a>
   </article>
 </div>
+
+<br/><br/>
+<h1>Keynotes, invited talks, and lectures</h1>
+<hr />
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>So, You Want to Release a Dataset? Reflections on Benchmark Development, Community Building, and Making Robust Scientific Progress (Invited Talk)</h2>
+    <a href="https://research.atspotify.com/" style="text-decoration:none;color:inherit">Spotify</a><br/>
+    Virtual, September 2022<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/so-you-want-to-release-a-dataset-reflections-on-benchmark-development-community-building-and-making-robust-scientific-progress">SlideShare</a> |
+    <a href="../showpdf/?file=releasing-datasets-spotify2022-220916140856-f7c6c8f8">PDF</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Benchmarking for Neural Information Retrieval: MS MARCO, TREC, and Beyond (Keynote)</h2>
+    <a href="https://www.nliwod.org/past-workshops/2020/home.html" style="text-decoration:none;color:inherit">NLIWOD workshop</a>,
+    <a href="https://iswc2020.semanticweb.org/" style="text-decoration:none;color:inherit">International Semantic Web Conference</a><br/>
+    Virtual, November 2020<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/benchmarking-for-neural-information-retrieval-ms-marco-trec-and-beyond">SlideShare</a> |
+    <a href="../files/keynote-nliwod2020-benchmarking-201102133141.pptx">PPT</a><br/>
+  </article>
+</div>
+
+<br/><br/>
+<h1>Shared task organization</h1>
+<hr />
+* [Tip-of-the-Tongue task](https://ntcir-tot.github.io/), [NII Test Collection for IR Systems (NTCIR)](https://research.nii.ac.jp/ntcir/index-en.html), (2026)
+* [Tip-of-the-Tongue track](https://trec-tot.github.io/), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2023-2025)
+* [Deep Learning track](https://microsoft.github.io/msmarco/TREC-Deep-Learning), [Text REtrieval Conference (TREC)](https://trec.nist.gov/), (2019-2023)
+* [Microsoft MAchine Reading COmprehension (MS MARCO)](http://www.msmarco.org/) passage and document ranking leaderboards, November 2018.
+
+<br/><br/>
+<h1>Workshop organization</h1>
+<hr />
+* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2025/), [SIGIR](https://sigir2025.dei.unipd.it/), July 2025
+* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/WSDM2025/), [WSDM](https://www.wsdm-conference.org/2025/), March 2025
+* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2024/), [SIGIR](https://sigir.org/sigir2024/), July 2024
