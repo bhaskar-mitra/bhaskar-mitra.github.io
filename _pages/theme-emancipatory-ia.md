@@ -14,30 +14,30 @@ Examples of structural oppression in this context include colonialism, racism, p
 <hr />
 <div class="list__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Access, for What? Critical Reflections on the Goals, Values, and Imaginaries of Our Research Communities</h2>
+    <h2>Information Access, for What? Critical Reflections on the Goals, Values, and Imaginaries of Our Research Communities (Keynote)</h2>
     <a href="https://chiir2027.github.io/" style="text-decoration:none;color:inherit">ACM CHIIR</a><br/>
     Berlin, Germany, March 2027<br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Seize the Means of Retrieval: Safeguarding Our Information Platforms from Corporate and Authoritarian Capture</h2>
+    <h2>Seize the Means of Retrieval: Safeguarding Our Information Platforms from Corporate and Authoritarian Capture (Keynote)</h2>
     <a href="https://research.nii.ac.jp/ntcir/ntcir-19/" style="text-decoration:none;color:inherit">NTCIR</a><br/>
     Tokyo, Japan, December 2026<br/>
     <a href="../files/emancipatory-ir-ntcir2026-keynote.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Retrieval & Society</h2>
+    <h2>Information Retrieval & Society (Lecture)</h2>
     <a href="https://www.ru.nl/en" style="text-decoration:none;color:inherit">Radboud University</a><br/>
     Virtual, December 2026<br/>
     <a href="../files/IR-and-Society-Radboud.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Emancipatory Information Retrieval: Towards Critical IR Theories and Practices</h2>
+    <h2>Emancipatory Information Retrieval: Towards Critical IR Theories and Practices (Keynote)</h2>
     <a href="https://sigir2026.org/" style="text-decoration:none;color:inherit">ACM SIGIR</a><br/>
     Naarm / Melbourne, Australia, July 2026<br/>
     <a href="../files/emancipatory-ir-sigir2026-keynote.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Access of the Oppressed: Envisioning Emancipatory Information Access Platforms</h2>
+    <h2>Information Access of the Oppressed: Envisioning Emancipatory Information Access Platforms (Keynote)</h2>
     <a href="https://sites.google.com/view/calcconference/calc2026" style="text-decoration:none;color:inherit">Critical Approaches to Libraries Conference (CALC)</a><br/>
     Virtual, May 2026<br/>
     <a href="../files/Information-Access-of-the-Oppressed-CALC2026.pptx">PPT</a> |
@@ -45,21 +45,21 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="../files/calc26-sketchnote.pdf">Sketchnote</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Access of the Oppressed: Envisioning Emancipatory Information Access Platforms</h2>
+    <h2>Information Access of the Oppressed: Envisioning Emancipatory Information Access Platforms (Invited Talk)</h2>
     <a href="https://starlingcentre.ca/" style="text-decoration:none;color:inherit">Starling Centre for Just Technologies and Just Societies</a><br/>
     Virtual, March 2026<br/>
     <a href="https://www.slideshare.net/slideshow/information-access-of-the-oppressed-envisioning-emancipatory-information-access-platforms-d3b0/286697077">SlideShare</a> |
     <a href="../files/Information-Access-of-the-Oppressed-20260325.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Retrieval & Society</h2>
+    <h2>Information Retrieval & Society (Lecture)</h2>
     <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
     Virtual, March 2026<br/>
     <a href="https://www.slideshare.net/slideshow/information-retrieval-society-lecture-notes/286696883">SlideShare</a> |
     <a href="../files/IR-and-Society-UCL2.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Access of the Oppressed: Envisioning Emancipatory Information Access Platforms</h2>
+    <h2>Information Access of the Oppressed: Envisioning Emancipatory Information Access Platforms (Invited Talk)</h2>
     <a href="https://www.ucl.ac.uk/arts-humanities/information-studies" style="text-decoration:none;color:inherit">Department of Information Studies</a>, <a href="https://www.ucl.ac.uk/" style="text-decoration:none;color:inherit">University College London</a><br/>
     Virtual, March 2026<br/>
     <a href="https://www.slideshare.net/slideshow/information-access-of-the-oppressed-envisioning-emancipatory-information-access-platforms/286569455">SlideShare</a> |
@@ -67,14 +67,14 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="https://www.youtube.com/watch?v=X51cwL7tCw0">Recording</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Retrieval & Society</h2>
+    <h2>Information Retrieval & Society (Lecture)</h2>
     <a href="https://irlab.science.uva.nl/about/" style="text-decoration:none;color:inherit">Information Retrieval Lab (IRLab)</a>, <a href="https://www.uva.nl/" style="text-decoration:none;color:inherit">University of Amsterdam (UvA)</a><br/>
     Virtual, March 2026<br/>
     <a href="https://www.slideshare.net/slideshow/information-retrieval-and-society-lecture-notes/286458675">SlideShare</a> |
     <a href="../files/IR-and-Society-UvA.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Emancipatory Information Retrieval: Radically Reorienting Information Retrieval Research to Resist Corporate and Authoritarian Capture of our Information Ecosystems</h2>
+    <h2>Emancipatory Information Retrieval: Radically Reorienting Information Retrieval Research to Resist Corporate and Authoritarian Capture of our Information Ecosystems (Keynote)</h2>
     <a href="https://fire.irsi.org.in/fire/2025/" style="text-decoration:none;color:inherit">Forum for Information Retrieval Evaluation (FIRE)</a><br/>
     Virtual, December 2025<br/>
     <a href="https://www.slideshare.net/slideshow/emancipatory-information-retrieval-radically-reorienting-information-retrieval-research-to-resist-corporate-and-authoritarian-capture-of-our-information-ecosystems/284702258">SlideShare</a> |
@@ -82,14 +82,14 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="https://www.youtube.com/watch?v=yY4ricuzSlw&t=1335s">Recording</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Sociotechnical Implications of RAG for Information Access</h2>
+    <h2>Sociotechnical Implications of RAG for Information Access (Invited Talk)</h2>
     <a href="https://www.dagstuhl.de/25391" style="text-decoration:none;color:inherit">Dagstuhl Seminar 25391: Retrieval-Augmented Generation – The Future of Search?</a><br/>
     Wadern, Germany, September 2025<br/>
     <a href="https://www.slideshare.net/slideshow/sociotechnical-implications-of-rag-for-information-access/283357660">SlideShare</a> |
     <a href="../files/RAG-and-Society-Dagstuhl2025.pptx">PPT</a><br/>
   </article>  
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Emancipatory Information Retrieval</h2>
+    <h2>Emancipatory Information Retrieval (Invited Talk)</h2>
     <a href="https://www.ucc.ie/en/apsych/research/people-and-tech/" style="text-decoration:none;color:inherit">People and Technology Lab (PATLab)</a>,
     <a href="https://www.ucc.ie/en" style="text-decoration:none;color:inherit">University College Cork</a><br/>
     Virtual, March 2025<br/>
@@ -98,7 +98,7 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="https://www.youtube.com/watch?v=wK-nHCg_ZHg">Recording</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Sociotechnical Implications of Generative AI for Information Access</h2>
+    <h2>Sociotechnical Implications of Generative AI for Information Access (Invited Talk)</h2>
     (Re)defining Responsible AI workshop,
     <a href="https://mila.quebec/en" style="text-decoration:none;color:inherit">MILA</a><br/>
     Montréal, Canada, October 2024<br/>
@@ -106,7 +106,7 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="../files/gen-ir-and-society-mila2024-241012181433-6924cca6.pptx">PPT</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Bias and Beyond: On Generative AI and the Future of Search and Society</h2>
+    <h2>Bias and Beyond: On Generative AI and the Future of Search and Society (Keynote)</h2>
     <a href="https://biasinrecsys.github.io/sigir2024/" style="text-decoration:none;color:inherit">The International Workshop on Algorithmic Bias in Search and Recommendation (BIAS)</a>,
     <a href="https://sigir.org/sigir2024/" style="text-decoration:none;color:inherit">SIGIR</a><br/>
     Washington D.C., USA, July 2024<br/>
@@ -114,7 +114,7 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="../showpdf/?file=bias-and-beyond-sigir2024-240710232657-1bd8e554">PDF</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Search and Society: Reimagining Information Access for Radical Futures</h2>
+    <h2>Search and Society: Reimagining Information Access for Radical Futures (Invited Talk)</h2>
     <a href="https://www.caiac.ca/en/conferences/canadianai-2024/responsible-ai" style="text-decoration:none;color:inherit">Canadian AI 2024</a><br/>
     Guelph, Canada, May 2024<br/>
     <a href="https://www.slideshare.net/slideshow/search-and-society-reimagining-information-access-for-radical-futures/269368270">SlideShare</a> |
