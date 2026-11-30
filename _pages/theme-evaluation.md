@@ -12,14 +12,14 @@ This research theme focuses on the design and develoment of new metrics, benchma
 <hr />
 <div class="list__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>So, You Want to Release a Dataset? Reflections on Benchmark Development, Community Building, and Making Robust Scientific Progress</h2>
+    <h2>So, You Want to Release a Dataset? Reflections on Benchmark Development, Community Building, and Making Robust Scientific Progress (Invited Talk)</h2>
     <a href="https://research.atspotify.com/" style="text-decoration:none;color:inherit">Spotify</a><br/>
     Virtual, September 2022<br/>
     <a href="https://www.slideshare.net/BhaskarMitra3/so-you-want-to-release-a-dataset-reflections-on-benchmark-development-community-building-and-making-robust-scientific-progress">SlideShare</a> |
     <a href="../showpdf/?file=releasing-datasets-spotify2022-220916140856-f7c6c8f8">PDF</a><br/>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Benchmarking for Neural Information Retrieval: MS MARCO, TREC, and Beyond</h2>
+    <h2>Benchmarking for Neural Information Retrieval: MS MARCO, TREC, and Beyond (Keynote)</h2>
     <a href="https://www.nliwod.org/past-workshops/2020/home.html" style="text-decoration:none;color:inherit">NLIWOD workshop</a>,
     <a href="https://iswc2020.semanticweb.org/" style="text-decoration:none;color:inherit">International Semantic Web Conference</a><br/>
     Virtual, November 2020<br/>
