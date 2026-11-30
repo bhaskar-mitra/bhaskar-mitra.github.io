@@ -8,33 +8,6 @@ author_profile: true
 This research theme focuses on the development and application of (large and small) language models for information access, information extraction, and evaluation.
 
 <br/>
-<h1>Keynotes, invited talks, and lectures</h1>
-<hr />
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>A Simple Introduction to Word Embeddings (Lecture)</h2>
-    <a href="http://www.northeastern.edu/seattle/" style="text-decoration:none;color:inherit">North Eastern University</a><br/>
-    Seattle, USA, April 2016<br/>
-    <a href="http://www.slideshare.net/BhaskarMitra3/a-simple-introduction-to-word-embeddings">SlideShare</a> |
-    <a href="../files/introductiontowordembeddings-160405062343.pptx">PPT</a><br/>
-  </article>
-</div>
-
-<br/><br/>
-<h1>Invited participation</h1>
-<hr />
-* [Dagstuhl Seminar on Retrieval-Augmented Generation – The Future of Search?](https://www.dagstuhl.de/25391), September 2025
-* [Future of Information Retrieval Research in the Age of Generative AI](https://cra.org/ccc/events/future-of-information-retrieval-research-in-the-age-of-generative-ai-ccc-visioning-workshop/) ([report](https://bhaskar-mitra.github.io/showpdf/?file=CCC-Report_-Future-of-Information-Retrieval-Research-in-the-Age-of-Generative-AI_FINAL)), by [Computing Community Consortium](https://cra.org/ccc/), July 2024
-
-<br/><br/>
-<h1>Workshop organization</h1>
-<hr />
-* [VulGen: International Workshop on Vulnerabilities in Generative Systems for Information Retrieval](https://vulgen-workshop.github.io/SIGIR2026/), [SIGIR](https://sigir2026.org/), July 2026
-* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2025/), [SIGIR](https://sigir2025.dei.unipd.it/), July 2025
-* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/WSDM2025/), [WSDM](https://www.wsdm-conference.org/2025/), March 2025
-* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2024/), [SIGIR](https://sigir.org/sigir2024/), July 2024
-
-<br /><br />
 <h1>Publications</h1>
 <hr />
 <div class="list__item">
@@ -165,3 +138,30 @@ This research theme focuses on the development and application of (large and sma
     <a href="https://arxiv.org/abs/2402.04437">ArXiv</a>
   </article>
 </div>
+
+<br/><br/>
+<h1>Keynotes, invited talks, and lectures</h1>
+<hr />
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>A Simple Introduction to Word Embeddings (Lecture)</h2>
+    <a href="http://www.northeastern.edu/seattle/" style="text-decoration:none;color:inherit">North Eastern University</a><br/>
+    Seattle, USA, April 2016<br/>
+    <a href="http://www.slideshare.net/BhaskarMitra3/a-simple-introduction-to-word-embeddings">SlideShare</a> |
+    <a href="../files/introductiontowordembeddings-160405062343.pptx">PPT</a><br/>
+  </article>
+</div>
+
+<br/><br/>
+<h1>Invited participation</h1>
+<hr />
+* [Dagstuhl Seminar on Retrieval-Augmented Generation – The Future of Search?](https://www.dagstuhl.de/25391), September 2025
+* [Future of Information Retrieval Research in the Age of Generative AI](https://cra.org/ccc/events/future-of-information-retrieval-research-in-the-age-of-generative-ai-ccc-visioning-workshop/) ([report](https://bhaskar-mitra.github.io/showpdf/?file=CCC-Report_-Future-of-Information-Retrieval-Research-in-the-Age-of-Generative-AI_FINAL)), by [Computing Community Consortium](https://cra.org/ccc/), July 2024
+
+<br/><br/>
+<h1>Workshop organization</h1>
+<hr />
+* [VulGen: International Workshop on Vulnerabilities in Generative Systems for Information Retrieval](https://vulgen-workshop.github.io/SIGIR2026/), [SIGIR](https://sigir2026.org/), July 2026
+* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2025/), [SIGIR](https://sigir2025.dei.unipd.it/), July 2025
+* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/WSDM2025/), [WSDM](https://www.wsdm-conference.org/2025/), March 2025
+* [LLM4Eval: Large Language Model for Evaluation in IR](https://llm4eval.github.io/SIGIR2024/), [SIGIR](https://sigir.org/sigir2024/), July 2024
