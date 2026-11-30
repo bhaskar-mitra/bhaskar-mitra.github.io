@@ -9,61 +9,7 @@ Information access systems mediate what information gets exposure.
 This raises several concerns of fairness, diversity, transparency, and privacy in the context of information access.
 This research theme focuses on the study and mitigation of allocative and representational harms from disparate exposure.
 
-
 <br/>
-<h1>Keynotes, invited talks, and lectures</h1>
-<hr />
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Retrieval & Society (Lecture)</h2>
-    <a href="https://www.ru.nl/en" style="text-decoration:none;color:inherit">Radboud University</a><br/>
-    Virtual, December 2026<br/>
-    <a href="../files/IR-and-Society-Radboud.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Retrieval & Society (Lecture)</h2>
-    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
-    Virtual, March 2026<br/>
-    <a href="https://www.slideshare.net/slideshow/information-retrieval-society-lecture-notes/286696883">SlideShare</a> |
-    <a href="../files/IR-and-Society-UCL2.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Retrieval & Society (Lecture)</h2>
-    <a href="https://irlab.science.uva.nl/about/" style="text-decoration:none;color:inherit">Information Retrieval Lab (IRLab)</a>, <a href="https://www.uva.nl/" style="text-decoration:none;color:inherit">University of Amsterdam (UvA)</a><br/>
-    Virtual, March 2026<br/>
-    <a href="https://www.slideshare.net/slideshow/information-retrieval-and-society-lecture-notes/286458675">SlideShare</a> |
-    <a href="../files/IR-and-Society-UvA.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Bias and Beyond: On Generative AI and the Future of Search and Society (Keynote)</h2>
-    <a href="https://biasinrecsys.github.io/sigir2024/" style="text-decoration:none;color:inherit">The International Workshop on Algorithmic Bias in Search and Recommendation (BIAS)</a>,
-    <a href="https://sigir.org/sigir2024/" style="text-decoration:none;color:inherit">SIGIR</a><br/>
-    Washington D.C., USA, July 2024<br/>
-    <a href="https://www.slideshare.net/slideshow/bias-and-beyond-on-generative-ai-and-the-future-of-search-and-society/270176334">SlideShare</a> |
-    <a href="../showpdf/?file=bias-and-beyond-sigir2024-240710232657-1bd8e554">PDF</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Joint Multisided Exposure Fairness for Search and Recommendation (Invited Talk)</h2>
-    <a href="https://www.meetup.com/sea-search-engines-amsterdam/" style="text-decoration:none;color:inherit"> SEA: Search Engines Amsterdam</a><br/>
-    Virtual, January 2023<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/joint-multisided-exposure-fairness-for-search-and-recommendation">SlideShare</a> |
-    <a href="../files/jme-sea-230120163930-75c96288.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Multisided Exposure Fairness for Search and Recommendation (Invited Talk)</h2>
-    <a href="https://www.lowes.com/" style="text-decoration:none;color:inherit">Lowe's</a><br/>
-    Virtual, June 2022<br/>
-    <a href="https://www.slideshare.net/BhaskarMitra3/multisided-exposure-fairness-for-search-and-recommendation">SlideShare</a> |
-    <a href="../files/jme-external-220608152047-62a78c4e.pptx">PPT</a><br/>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Multisided Exposure Fairness for Search and Recommendation (Invited Talk)</h2>
-    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-montreal/" style="text-decoration:none;color:inherit">Microsoft Research Montreal</a><br/>
-    Virtual, February 2022<br/>
-  </article>
-</div>
-
-<br /><br />
 <h1>Publications</h1>
 <hr />
 <div class="list__item">
@@ -189,5 +135,59 @@ This research theme focuses on the study and mitigation of allocative and repres
     <a href="https://dl.acm.org/doi/10.1145/3340531.3411962">Publication</a> |
     <a href="../showpdf/?file=3340531.3411962">PDF</a> |
     <a href="https://arxiv.org/abs/2004.13157">ArXiv</a>
+  </article>
+</div>
+
+
+<br/><br/>
+<h1>Keynotes, invited talks, and lectures</h1>
+<hr />
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Information Retrieval & Society (Lecture)</h2>
+    <a href="https://www.ru.nl/en" style="text-decoration:none;color:inherit">Radboud University</a><br/>
+    Virtual, December 2026<br/>
+    <a href="../files/IR-and-Society-Radboud.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Information Retrieval & Society (Lecture)</h2>
+    <a href="https://www.ucl.ac.uk/computer-science/" style="text-decoration:none;color:inherit">University College London</a><br/>
+    Virtual, March 2026<br/>
+    <a href="https://www.slideshare.net/slideshow/information-retrieval-society-lecture-notes/286696883">SlideShare</a> |
+    <a href="../files/IR-and-Society-UCL2.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Information Retrieval & Society (Lecture)</h2>
+    <a href="https://irlab.science.uva.nl/about/" style="text-decoration:none;color:inherit">Information Retrieval Lab (IRLab)</a>, <a href="https://www.uva.nl/" style="text-decoration:none;color:inherit">University of Amsterdam (UvA)</a><br/>
+    Virtual, March 2026<br/>
+    <a href="https://www.slideshare.net/slideshow/information-retrieval-and-society-lecture-notes/286458675">SlideShare</a> |
+    <a href="../files/IR-and-Society-UvA.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Bias and Beyond: On Generative AI and the Future of Search and Society (Keynote)</h2>
+    <a href="https://biasinrecsys.github.io/sigir2024/" style="text-decoration:none;color:inherit">The International Workshop on Algorithmic Bias in Search and Recommendation (BIAS)</a>,
+    <a href="https://sigir.org/sigir2024/" style="text-decoration:none;color:inherit">SIGIR</a><br/>
+    Washington D.C., USA, July 2024<br/>
+    <a href="https://www.slideshare.net/slideshow/bias-and-beyond-on-generative-ai-and-the-future-of-search-and-society/270176334">SlideShare</a> |
+    <a href="../showpdf/?file=bias-and-beyond-sigir2024-240710232657-1bd8e554">PDF</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Joint Multisided Exposure Fairness for Search and Recommendation (Invited Talk)</h2>
+    <a href="https://www.meetup.com/sea-search-engines-amsterdam/" style="text-decoration:none;color:inherit"> SEA: Search Engines Amsterdam</a><br/>
+    Virtual, January 2023<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/joint-multisided-exposure-fairness-for-search-and-recommendation">SlideShare</a> |
+    <a href="../files/jme-sea-230120163930-75c96288.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Multisided Exposure Fairness for Search and Recommendation (Invited Talk)</h2>
+    <a href="https://www.lowes.com/" style="text-decoration:none;color:inherit">Lowe's</a><br/>
+    Virtual, June 2022<br/>
+    <a href="https://www.slideshare.net/BhaskarMitra3/multisided-exposure-fairness-for-search-and-recommendation">SlideShare</a> |
+    <a href="../files/jme-external-220608152047-62a78c4e.pptx">PPT</a><br/>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Multisided Exposure Fairness for Search and Recommendation (Invited Talk)</h2>
+    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-montreal/" style="text-decoration:none;color:inherit">Microsoft Research Montreal</a><br/>
+    Virtual, February 2022<br/>
   </article>
 </div>
