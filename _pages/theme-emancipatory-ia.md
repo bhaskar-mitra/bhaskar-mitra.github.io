@@ -10,6 +10,83 @@ The term "emancipatory" here signifies the moral concerns—central to this fiel
 Examples of structural oppression in this context include colonialism, racism, patriarchy, casteism, transphobia, religious persecution, and ableism.
 
 <br/>
+<h1>Publications</h1>
+<hr />
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Information Access of the Oppressed: Freirean Design for Emancipatory Information Access</h2>
+    Bhaskar Mitra, Nicola Neophytou, and Sireesh Gururaja<br/>
+    Preprint, 2026<br/>
+    <a href="../showpdf/?file=information-access-of-the-oppressed">PDF</a> |
+    <a href="https://arxiv.org/abs/2601.09600">ArXiv</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Open, to What End? A Capability-Theoretic Perspective on Open Search</h2>
+    Nicola Neophytou and Bhaskar Mitra<br/>
+    In proc. Open Search Symposium, 2026<br/>
+    <a href="https://e-publishing.cern.ch/index.php/OSSYM/issue/view/ossym2026/OSSYM-2026-Proceedings">Publication</a> (Page 39) |
+    <a href="../showpdf/?file=open-to-what-end">PDF</a> |
+    <a href="https://arxiv.org/abs/2603.14584">ArXiv</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Emancipatory IR: Towards Critical Theories and Practices</h2>
+    Bhaskar Mitra<br/>
+    In proc. SEASON, 2026<br/>
+    <a href="https://searchenginesandsociety.net/wp-content/uploads/2026/09/SEASON2026_paper_30.pdf">Publication</a> |
+    <a href="../showpdf/?file=emancipatory-ir-season2026">PDF</a> |
+    <a href="../files/emancipatory-ir-season2026.pptx">PPT</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Towards Critical IR Theories and Practices</h2>
+    Bhaskar Mitra<br/>
+    In ACM SIGIR Forum, 2026<br/>
+    <a href="https://dl.acm.org/doi/10.1145/3841298.3841311">Publication</a> |
+    <a href="../showpdf/?file=critical-ir">PDF</a> |
+    <a href="https://arxiv.org/abs/2606.30984">ArXiv</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Emancipatory Information Retrieval: Towards Critical IR Theories and Practices</h2>
+    Bhaskar Mitra<br/>
+    In proc. ACM SIGIR, 2026<br/>
+    <a href="https://dl.acm.org/doi/10.1145/3805712.3809405">Publication</a> |
+    <a href="../showpdf/?file=emancipatory-ir-sigir2026-keynote">PDF</a> |
+    <a href="../files/emancipatory-ir-sigir2026-keynote.pptx">PPT</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Justice, Emancipation, Democracy, and Information Access (JEDI): The SIGIR Workshop on Resisting Corporate and Authoritarian Capture of Information Access Platforms</h2>
+    Bhaskar Mitra, Dana Mckay, Michael D. Ekstrand, Sanne Vrijenhoek, and Maria Murray<br/>
+    In proc. ACM SIGIR, 2026<br/>
+    <a href="https://dl.acm.org/doi/10.1145/3805712.3808651">Publication</a> |
+    <a href="../showpdf/?file=3805712.3808651">PDF</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Emancipatory Information Retrieval</h2>
+    Bhaskar Mitra<br/>
+    In Information Retrieval Research Journal (IRRJ), 2025<br/>
+    <a href="https://irrj.org/article/view/24531">Publication</a> |
+    <a href="../showpdf/?file=emancipatory-ir">PDF</a> |
+    <a href="https://arxiv.org/abs/2501.19241">ArXiv</a> |
+    <a href="../files/emancipatory-ir-irrj.pptx">PPT</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Search and Society: Reimagining Information Access for Radical Futures</h2>
+    Bhaskar Mitra<br/>
+    In Information Retrieval Research Journal (IRRJ), 2025<br/>
+    <a href="https://irrj.org/article/view/19654">Publication</a> |
+    <a href="../showpdf/?file=19654_Mitra">PDF</a> |
+    <a href="https://arxiv.org/abs/2403.17901">ArXiv</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Sociotechnical Implications of Generative Artificial Intelligence for Information Access</h2>
+    Bhaskar Mitra, Henriette Cramer, and Olya Gurevich <br/>
+    In book "Information Access in the Era of Generative AI" (editors: Chirag Shah and Ryen White), Springer Nature, 2025<br/>
+    <a href="https://link.springer.com/chapter/10.1007/978-3-031-73147-1_7">Publication</a> |
+    <a href="../showpdf/?file=978-3-031-73147-1_7">PDF</a> |
+    <a href="https://arxiv.org/abs/2405.11612">ArXiv</a>
+  </article>
+</div>
+
+<br/><br/>
 <h1>Keynotes, invited talks, and lectures</h1>
 <hr />
 <div class="list__item">
@@ -132,80 +209,3 @@ Examples of structural oppression in this context include colonialism, racism, p
 <h1>Other event organization</h1>
 <hr />
 * [Justice, Emancipation, Democracy, and Information Access (JEDI) Social](https://jedi.inertial.science/facct2026/), [FAccT](https://facctconference.org/2026/), June 2026
-
-<br /><br />
-<h1>Publications</h1>
-<hr />
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Information Access of the Oppressed: Freirean Design for Emancipatory Information Access</h2>
-    Bhaskar Mitra, Nicola Neophytou, and Sireesh Gururaja<br/>
-    Preprint, 2026<br/>
-    <a href="../showpdf/?file=information-access-of-the-oppressed">PDF</a> |
-    <a href="https://arxiv.org/abs/2601.09600">ArXiv</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Open, to What End? A Capability-Theoretic Perspective on Open Search</h2>
-    Nicola Neophytou and Bhaskar Mitra<br/>
-    In proc. Open Search Symposium, 2026<br/>
-    <a href="https://e-publishing.cern.ch/index.php/OSSYM/issue/view/ossym2026/OSSYM-2026-Proceedings">Publication</a> (Page 39) |
-    <a href="../showpdf/?file=open-to-what-end">PDF</a> |
-    <a href="https://arxiv.org/abs/2603.14584">ArXiv</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Emancipatory IR: Towards Critical Theories and Practices</h2>
-    Bhaskar Mitra<br/>
-    In proc. SEASON, 2026<br/>
-    <a href="https://searchenginesandsociety.net/wp-content/uploads/2026/09/SEASON2026_paper_30.pdf">Publication</a> |
-    <a href="../showpdf/?file=emancipatory-ir-season2026">PDF</a> |
-    <a href="../files/emancipatory-ir-season2026.pptx">PPT</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Towards Critical IR Theories and Practices</h2>
-    Bhaskar Mitra<br/>
-    In ACM SIGIR Forum, 2026<br/>
-    <a href="https://dl.acm.org/doi/10.1145/3841298.3841311">Publication</a> |
-    <a href="../showpdf/?file=critical-ir">PDF</a> |
-    <a href="https://arxiv.org/abs/2606.30984">ArXiv</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Emancipatory Information Retrieval: Towards Critical IR Theories and Practices</h2>
-    Bhaskar Mitra<br/>
-    In proc. ACM SIGIR, 2026<br/>
-    <a href="https://dl.acm.org/doi/10.1145/3805712.3809405">Publication</a> |
-    <a href="../showpdf/?file=emancipatory-ir-sigir2026-keynote">PDF</a> |
-    <a href="../files/emancipatory-ir-sigir2026-keynote.pptx">PPT</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Justice, Emancipation, Democracy, and Information Access (JEDI): The SIGIR Workshop on Resisting Corporate and Authoritarian Capture of Information Access Platforms</h2>
-    Bhaskar Mitra, Dana Mckay, Michael D. Ekstrand, Sanne Vrijenhoek, and Maria Murray<br/>
-    In proc. ACM SIGIR, 2026<br/>
-    <a href="https://dl.acm.org/doi/10.1145/3805712.3808651">Publication</a> |
-    <a href="../showpdf/?file=3805712.3808651">PDF</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Emancipatory Information Retrieval</h2>
-    Bhaskar Mitra<br/>
-    In Information Retrieval Research Journal (IRRJ), 2025<br/>
-    <a href="https://irrj.org/article/view/24531">Publication</a> |
-    <a href="../showpdf/?file=emancipatory-ir">PDF</a> |
-    <a href="https://arxiv.org/abs/2501.19241">ArXiv</a> |
-    <a href="../files/emancipatory-ir-irrj.pptx">PPT</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Search and Society: Reimagining Information Access for Radical Futures</h2>
-    Bhaskar Mitra<br/>
-    In Information Retrieval Research Journal (IRRJ), 2025<br/>
-    <a href="https://irrj.org/article/view/19654">Publication</a> |
-    <a href="../showpdf/?file=19654_Mitra">PDF</a> |
-    <a href="https://arxiv.org/abs/2403.17901">ArXiv</a>
-  </article>
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Sociotechnical Implications of Generative Artificial Intelligence for Information Access</h2>
-    Bhaskar Mitra, Henriette Cramer, and Olya Gurevich <br/>
-    In book "Information Access in the Era of Generative AI" (editors: Chirag Shah and Ryen White), Springer Nature, 2025<br/>
-    <a href="https://link.springer.com/chapter/10.1007/978-3-031-73147-1_7">Publication</a> |
-    <a href="../showpdf/?file=978-3-031-73147-1_7">PDF</a> |
-    <a href="https://arxiv.org/abs/2405.11612">ArXiv</a>
-  </article>
-</div>
