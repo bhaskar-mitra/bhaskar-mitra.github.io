@@ -12,7 +12,7 @@ This research theme focuses on the development and application of (large and sma
 <hr />
 <div class="list__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>A Simple Introduction to Word Embeddings</h2>
+    <h2>A Simple Introduction to Word Embeddings (Lecture)</h2>
     <a href="http://www.northeastern.edu/seattle/" style="text-decoration:none;color:inherit">North Eastern University</a><br/>
     Seattle, USA, April 2016<br/>
     <a href="http://www.slideshare.net/BhaskarMitra3/a-simple-introduction-to-word-embeddings">SlideShare</a> |
