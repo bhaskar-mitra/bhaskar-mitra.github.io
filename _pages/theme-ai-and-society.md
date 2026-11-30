@@ -12,7 +12,7 @@ This research theme focuses on the inter-disciplinary study of the sociotechnica
 <hr />
 <div class="list__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2>Sociotechnical Implications of Generative AI for Information Access</h2>
+    <h2>Sociotechnical Implications of Generative AI for Information Access (Invited talk)</h2>
     (Re)defining Responsible AI workshop,
     <a href="https://mila.quebec/en" style="text-decoration:none;color:inherit">MILA</a><br/>
     Montréal, Canada, October 2024<br/>
