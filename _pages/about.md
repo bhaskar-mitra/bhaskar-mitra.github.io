@@ -9,7 +9,7 @@ redirect_from:
 
 I am an information access researcher based in Tiohtià:ke / Mooniyang / Montréal, Canada.
 My research focuses on the intersection of online information access, machine learning / AI, and concerns of social justice and emancipation.
-I have two decades of industry experience and currently working as an independent researcher.
+I have two decades of industry experience and am currently working as an independent researcher.
 I co-founded several community benchmarking efforts including the MS MARCO ranking leaderboards, two TREC Tracks co-sponsored by the US National Institute of Standards and Technology (NIST): the Deep Learning Track (2019-2023) and the Tip-of-the-Tongue Track (2023-2025), and the NTCIR Tip-of-the-Tongue Task (2026).
 I have co-authored one book ("[An Introduction to Neural Information Retrieval](https://www.emerald.com/ftinr/article-abstract/13/1/1/1328679/An-Introduction-to-Neural-Information-Retrieval)" with Emerald Publishing) and one book chapter ("[Sociotechnical Implications of Generative Artificial Intelligence for Information Access](https://link.springer.com/chapter/10.1007/978-3-031-73147-1_7)" with Springer Publishing).
 I have received several awards for my research, including two [ACM SIGIR Early Career Researcher Awards](https://sigir.org/awards/sigir-ecr-awards/) (2024) for excellence in research and in community engagement.
