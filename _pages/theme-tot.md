@@ -20,6 +20,7 @@ Current IR systems are not well-equipped to address ToT information needs.
     Jaime Arguello, Fernando Diaz, Maik Fröebe, Xuhong He, To Eun Kim, and Bhaskar Mitra<br/>
     In proc. NTCIR, 2026<br/>
     <a href="../showpdf/?file=ntcir_tot_2026">PDF</a>
+    <a href="../files/tot-ntcir-2026-overview.pptx">PPT</a>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     <h2>Multilingual and Domain-Agnostic Tip-of-the-Tongue Query Generation for Simulated Evaluation</h2>
