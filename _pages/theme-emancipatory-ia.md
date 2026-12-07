@@ -21,6 +21,13 @@ Examples of structural oppression in this context include colonialism, racism, p
     <a href="https://arxiv.org/abs/2601.09600">ArXiv</a>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2>Seize the Means of Retrieval: Safeguarding Our Information Platforms from Corporate and Authoritarian Capture</h2>
+    Bhaskar Mitra<br/>
+    In proc. NTCIR, 2026<br/>
+    <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/01-NTCIR19-KEYNOTE-MitraB.pdf">Publication</a> |
+    <a href="../files/emancipatory-ir-ntcir2026-keynote.pptx">PPT</a>
+  </article>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     <h2>Open, to What End? A Capability-Theoretic Perspective on Open Search</h2>
     Nicola Neophytou and Bhaskar Mitra<br/>
     In proc. Open Search Symposium, 2026<br/>
