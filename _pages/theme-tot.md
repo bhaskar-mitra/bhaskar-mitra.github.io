@@ -19,6 +19,7 @@ Current IR systems are not well-equipped to address ToT information needs.
     <h2>Overview of the NTCIR-19 Tip-of-the-Tongue Task</h2>
     Jaime Arguello, Fernando Diaz, Maik Fröebe, Xuhong He, To Eun Kim, and Bhaskar Mitra<br/>
     In proc. NTCIR, 2026<br/>
+    <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/01-NTCIR19-OV-TOT-ArguelloJ.pdf">Publication</a> |
     <a href="../showpdf/?file=ntcir_tot_2026">PDF</a> |
     <a href="../files/tot-ntcir-2026-overview.pptx">PPT</a>
   </article>
