@@ -72,7 +72,7 @@ Featured work
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
             <a href="https://link.springer.com/chapter/10.1007/978-3-031-73147-1_7" rel="permalink">
-              Book Chapter: Sociotechnical Implications of Generative Artificial Intelligence for Information Access
+              Sociotechnical Implications of Generative Artificial Intelligence for Information Access (Book Chapter)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
@@ -85,7 +85,7 @@ Featured work
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
             <a href="https://www.nowpublishers.com/article/Details/INR-061" rel="permalink">
-              Book: An Introduction to Neural Information Retrieval
+              An Introduction to Neural Information Retrieval (Book)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
@@ -97,12 +97,12 @@ Featured work
         <td style="border:none"><img src="/images/emancipatory-ir-2-655x368.png" /></td>
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
-            <a href="https://www.youtube.com/watch?v=wK-nHCg_ZHg" rel="permalink">
-              Invited Talk: Emancipatory Information Retrieval
+            <a href="../files/emancipatory-ir-sigir2026-keynote.pptx" rel="permalink">
+              Emancipatory Information Retrieval: Towards Critical IR Theories and Practices (SIGIR 2026 Keynote)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
-            Our world today is facing a confluence of several mutually reinforcing crises each of which intersects with concerns of social justice and emancipation. This talk is a provocation for the role of computer-mediated information access in our emancipatory struggles. We define emancipatory information retrieval as the study and development of information access methods that challenge various forms of human oppression and situates its activities within broader collective emancipatory praxis. The term "emancipatory" here signifies the moral concerns of universal humanization of all peoples and the elimination of oppression to create the conditions under which we can collectively flourish. We present an early framework of practices, projects, and design provocations for emancipatory IR to challenge the field of IR research to embrace humanistic values and commit to universal emancipation and social justice.
+            Half a century ago, Belkin and Robertson called on the information science community to recognize the field's salient responsibility to society and urged us to develop a theoretical foundation for understanding what constitutes societal good that can inform information access research and technology development. Despite their prescient call-to-action, information retrieval (IR) today finds itself in a troubling situation. Our world is facing a confluence of several mutually reinforcing crises each of which intersects with concerns of social justice and emancipation, and in this moment of precarity, information access systems (e.g., search engines and chatbots) represent sites of conflict between oppression and emancipation. However, the current dominating frames of fairness and transparency are proving insufficient to address the emerging risks of user surveillance and manipulation and the risks of authoritarian capture of our information access platforms. These concerns are particularly serious today in light of the rising levels of democratic erosion worldwide and the increasing concentration of economic and political power in the hands of Big Tech. This talk is a provocation to reimagine how IR can support our emancipatory struggles, and a call for the IR community to rigorously incorporate critical theories and practices in our research.
           </p>
         </td>
       </tr>
@@ -111,7 +111,7 @@ Featured work
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
             <a href="https://trec-tot.github.io" rel="permalink">
-              Benchmark: TREC Tip-of-the-Tongue Track
+              TREC Tip-of-the-Tongue Track (Benchmark)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
@@ -124,7 +124,7 @@ Featured work
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
             <a href="https://microsoft.github.io/msmarco/TREC-Deep-Learning" rel="permalink">
-              Benchmark: TREC Deep Learning Track
+              TREC Deep Learning Track (Benchmark)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
@@ -137,7 +137,7 @@ Featured work
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
             <a href="https://microsoft.github.io/msmarco" rel="permalink">
-              Benchmark: MS MARCO
+              MS MARCO (Benchmark)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
@@ -150,7 +150,7 @@ Featured work
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
             <a href="https://neu-ir.weebly.com" rel="permalink">
-              Workshop: Neural Information Retrieval (Neu-IR)
+              Neu-IR: Neural Information Retrieval (Workshop)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
@@ -163,7 +163,7 @@ Featured work
         <td style="border:none">
           <h2 class="archive__item-title" itemprop="headline">
             <a href="https://discovery.ucl.ac.uk/id/eprint/10125532/1/dissertation-bmitra.pdf" rel="permalink">
-              PhD Thesis: Neural Methods for Effective, Efficient, and Exposure-Aware Information Retrieval
+              Neural Methods for Effective, Efficient, and Exposure-Aware Information Retrieval (PhD Thesis)
             </a>
           </h2>
           <p class="archive__item-excerpt" itemprop="description">
