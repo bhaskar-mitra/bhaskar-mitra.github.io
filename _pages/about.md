@@ -19,7 +19,7 @@ I am a member of [The Coalition for Independent Technology Research (CITR)](http
 I received my Ph.D. in Computer Science from University College London under the supervision of [Dr. Emine Yilmaz](https://sites.google.com/site/emineyilmaz/).
 
 I previously worked at Microsoft for nearly two decades, first at Bing and then at Microsoft Research.
-However, in 2025, I made the decision to [leave Big Tech and the broader for-profit tech industry](https://disjunctionsmag.com/articles/why-leaving-big-tech/) in objection to their devastating impact on society.
+However, in 2025, I made the decision to [leave Big Tech and the broader for-profit tech industry](https://disjunctionsmag.com/articles/why-leaving-big-tech/) in objection to their complicity in the ongoing genocide in Gaza and AI's growing adverse impact on our information ecosystems, the climate, labor rights, democracy, and historically marginalized communities.
 <br/><br/>
 
 **My research themes:**
