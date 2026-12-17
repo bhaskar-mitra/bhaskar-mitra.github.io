@@ -17,7 +17,8 @@ Examples of structural oppression in this context include colonialism, racism, p
     <h2>What is "Good" for IR-for-Good? A Critical Analysis of the Values and Norms in Societally-Motivated IR Research</h2>
     Bhaskar Mitra and Maria Heuss<br/>
     In proc. ECIR, 2027<br/>
-    <a href="../showpdf/?file=what-is-good">PDF</a>
+    <a href="../showpdf/?file=what-is-good">PDF</a> |
+    <a href="https://arxiv.org/abs/2612.27032">ArXiv</a>
   </article>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     <h2>Information Access of the Oppressed: Freirean Design for Emancipatory Information Access</h2>
